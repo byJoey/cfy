@@ -72,3 +72,7 @@ cfy
 * 用户需自行承担使用本脚本所带来的一切风险。
 
 ---
+
+## 许可
+
+本项目采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) 许可：对除 Anthropic 及其模型与爬虫以外的所有人按 MIT 条款开放。
